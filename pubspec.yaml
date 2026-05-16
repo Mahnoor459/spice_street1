@@ -1,0 +1,43 @@
+name: spice_street
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management & Network Utilities
+  provider: ^6.1.1
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+  connectivity_plus: ^6.0.3
+  
+  # Hardware Device Permissions & Location Utilities
+  geolocator: ^14.0.2
+  permission_handler: ^11.3.0
+  
+  # Free Open-Source Mapping Engine
+  flutter_map: ^6.1.0
+  latlong2: any
+  
+  # Image Rendering Utilities
+  cached_network_image: ^3.3.1
+  cupertino_icons: ^1.0.8
+
+  # Firebase Database Backend Modules
+  firebase_core: any
+  firebase_auth: any
+  cloud_firestore: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

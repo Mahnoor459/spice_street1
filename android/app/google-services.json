@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "153740970914",
+    "project_id": "spice-street-7fd00",
+    "storage_bucket": "spice-street-7fd00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153740970914:android:fc68a259ba51d58e3240fb",
+        "android_client_info": {
+          "package_name": "com.example.spice_street"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjaacJFckuItYKZsIM02l_ZrtnUxDWs7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
